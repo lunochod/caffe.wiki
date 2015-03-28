@@ -1,7 +1,7 @@
-# Requirements
+## Requirements
 
-# Get the Source Code
+## Get the Source Code
 
-# Configure and Build with OpenCL Support
+## Configure and Build with OpenCL Support
 
-# Run the Tests
+## Run the Tests
