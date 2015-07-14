@@ -1,27 +1,49 @@
 ## Requirements
 
-1. clBLAS
+1. clBLAS (development version preferred)
 2. openblas
 
 ## Get the Source Code
 
 `git clone https://github.com/lunochod/caffe.git`
 
-## Configure and Build with OpenCL Support
+## Configure and Build the Debug Version with OpenCL Support
 
 `mkdir -p caffe/build/OpenCL`
 
 `cd caffe/build/OpenCL`
 
-`cmake -DBLAS=open -DUSE_OPENCL=ON -DUSE_TIMER=OFF -DCMAKE_INSTALL_PREFIX=debug ../../`
+`cmake -DBLAS=open -DUSE_OPENCL=ON -DUSE_CLGEMM=ON -CMAKE_BUILD_TYPE=Debug -DUSE_TIMER=ON -DCMAKE_INSTALL_PREFIX=debug ../../`
 
 `make -j4`
+
+`make -j4 test.testbin`
+
+`make convert_cifar_data`
+
+`make install`
+
+## Configure and Build the Release Version with OpenCL Support
+
+`mkdir -p caffe/build/OpenCL`
+
+`cd caffe/build/OpenCL`
+
+`cmake -DBLAS=open -DUSE_OPENCL=ON -DUSE_CLGEMM=ON -CMAKE_BUILD_TYPE=Release -DUSE_TIMER=OFF -DCMAKE_INSTALL_PREFIX=release ../../`
+
+`make -j4`
+
+`make -j4 test.testbin`
+
+`make convert_cifar_data`
 
 `make install`
 
 ## Run the Unit Tests
 
-`make runtest`
+`cd release`
+
+`./bin/test.testbin`
 
 ## Run CIFAR10 Example
 
