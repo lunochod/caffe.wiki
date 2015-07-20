@@ -13,7 +13,7 @@
 
 `cd caffe/build/OpenCL`
 
-`cmake -DBLAS=open -DUSE_OPENCL=ON -DUSE_CLGEMM=ON -CMAKE_BUILD_TYPE=Debug -DUSE_TIMER=ON -DCMAKE_INSTALL_PREFIX=debug ../../`
+`cmake -DBLAS=open -DUSE_OPENCL=ON -DUSE_CLGEMM=ON -DCMAKE_BUILD_TYPE=Debug -DUSE_TIMER=ON -DCMAKE_INSTALL_PREFIX=debug ../../`
 
 `make -j4`
 
@@ -29,7 +29,7 @@
 
 `cd caffe/build/OpenCL`
 
-`cmake -DBLAS=open -DUSE_OPENCL=ON -DUSE_CLGEMM=ON -CMAKE_BUILD_TYPE=Release -DUSE_TIMER=OFF -DCMAKE_INSTALL_PREFIX=release ../../`
+`cmake -DBLAS=open -DUSE_OPENCL=ON -DUSE_CLGEMM=ON -DCMAKE_BUILD_TYPE=Release -DUSE_TIMER=OFF -DCMAKE_INSTALL_PREFIX=release ../../`
 
 `make -j4`
 
